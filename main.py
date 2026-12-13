@@ -1,9 +1,9 @@
 import os
 
 # Homesick starship cook recipe entry: writes the entry text to entry.txt.
-# Version v1.
+# Version v2.
 
-ENTRY = "Grandpa's scallion pancakes, minus scallions. Mix flour, warm water, salt; rest 20 minutes while the ship hums in B-flat, almost his kitchen radio. Roll thin, brush with oil, scatter freeze-dried chives and pretend. Pan-fry till blistered. Tear, don't cut—he tore. Dip in soy and vinegar, 2 to 1. If the first one burns, that's his too. He always ate the burnt one so we wouldn't."
+ENTRY = "Auntie's plum soup without plums. Simmer dried hibiscus and 4 sugar cubes in 2 cups water till it turns the red of her porch light. Add lemon powder, a pinch of salt, ice from the coolant tray (the clean one). She served it when the heat broke us. Out here nothing breaks the heat; the ship is always 21 degrees. Drink it cold anyway. Homesickness is a temperature you set yourself."
 
 assert 1 <= len(ENTRY) <= 500, len(ENTRY)
 
