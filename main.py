@@ -1,9 +1,9 @@
 import os
 
 # Homesick starship cook recipe entry: writes the entry text to entry.txt.
-# Version v4.
+# Final version v5.
 
-ENTRY = "Mother's tomato eggs, ship version. Rehydrate 2 tomato packets in half a cup of water; call it juice, don't look. Beat 3 powdered eggs with a spoon of condensed milk—she used sugar and never admitted it. Fry in galley oil till just set, fold tomatoes through, salt twice: once for taste, once because she always did. Serve over rice. Eat facing the wall where the window would be. Serves one, plus whoever she was feeding in her head."
+ENTRY = "Grandma's dumplings, galley edition. Flour-and-water wrappers, rolled with a coolant canister. Filling: rehydrated cabbage, protein crumble, ginger powder, too much white pepper—she measured pepper by mood. Pleat 12, boil till they float, then one minute more, her rule. She counted mine and said the ugly ones taste honest. There are 12. I counted twice. Nobody here knows why that matters, so I eat slowly."
 
 assert 1 <= len(ENTRY) <= 500, len(ENTRY)
 
